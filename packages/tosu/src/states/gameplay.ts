@@ -587,6 +587,8 @@ export class Gameplay extends AbstractState {
                 nGeki: this.statistics.perfect,
                 n300:
                     maxJudgementsAmount -
+                    this.statistics.perfect -
+                    this.statistics.good -
                     this.statistics.ok -
                     this.statistics.meh -
                     this.statistics.miss,
